@@ -1,0 +1,20 @@
+<svg viewBox="0 0 640 450" role="img" aria-label="E-rickshaw with a fare board, and a monkey on the roof holding a pair of glasses">
+<g fill="var(--far)"><path d="M20 400V250q0-70 46-128q46 58 46 128v150z"/><path d="M58 126h16V92h-16z"/><path d="M500 400V215q0-82 56-150q56 68 56 150v185z"/><path d="M548 70h16V30h-16z"/><path d="M564 32l34 10l-34 12z"/><path d="M112 400v-90h388v90z"/></g>
+<rect x="-3000" y="392" width="7000" height="58" fill="var(--road)"/>
+<ellipse cx="336" cy="410" rx="250" ry="11" fill="var(--shade)"/>
+<path d="M118 128h16v220h-16zM300 128h12v200h-12z" fill="var(--metal)"/>
+<path d="M452 128h13l58 128h-14z" fill="var(--metal)"/>
+<path d="M462 142l48 110h-92V142z" fill="var(--glass)"/>
+<path d="M134 214q0-14 14-14h20q12 0 12 14v66h-46z" fill="var(--seat)"/><path d="M134 270h118v24H134z" fill="var(--seat)"/>
+<path d="M196 272v-46q0-34 30-34t30 34v46z" fill="var(--pink)"/><path d="M203 196q-4-46 24-46t26 46l-6 30h-38z" fill="var(--pink2)"/><circle cx="230" cy="180" r="17" fill="#b9744a"/><circle cx="236" cy="172" r="2.6" fill="#7b0f2f"/>
+<path d="M356 280v-48q0-32 30-32t30 32v48z" fill="#fff"/><circle cx="388" cy="178" r="19" fill="#9a5c38"/><path d="M368 176q-2-24 20-24t21 20q-18-8-41 4z" fill="#2a1a14"/><path d="M402 222l50 20l-4 13l-52-12z" fill="#9a5c38"/><path d="M446 226l12 40" stroke="var(--metal)" stroke-width="7" stroke-linecap="round"/>
+<path d="M98 280h412l54 18q16 6 16 24v32H98z" fill="var(--rick)"/>
+<path d="M98 332h482v22H98z" fill="var(--rick2)"/>
+<circle cx="560" cy="318" r="12" fill="#fff"/><circle cx="560" cy="318" r="7" fill="var(--board)"/>
+<path d="M92 132q0-30 34-30h330q22 0 30 30z" fill="var(--rick)"/><path d="M92 126h394v12H92z" fill="var(--rick2)"/>
+<path d="M98 138h372" stroke="var(--pink)" stroke-width="10" stroke-dasharray="2 15" stroke-linecap="round"/>
+<g transform="rotate(-2 300 316)"><rect x="196" y="262" width="214" height="88" rx="7" fill="#fff" stroke="var(--pink)" stroke-width="5"/><text x="303" y="289" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="700" font-size="21" fill="#10262c">किराया सूची</text><text x="303" y="335" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="43" fill="#c4125a">₹10 · ₹20</text></g>
+<g><circle cx="176" cy="362" r="42" fill="#17191b"/><circle cx="176" cy="362" r="25" fill="var(--metal)"/><circle cx="176" cy="362" r="8" fill="#17191b"/><circle cx="506" cy="364" r="40" fill="#17191b"/><circle cx="506" cy="364" r="24" fill="var(--metal)"/><circle cx="506" cy="364" r="8" fill="#17191b"/></g>
+<path d="M452 338q6-34 54-34t62 36z" fill="var(--rick2)"/>
+<g><path d="M176 96q-54 6-50-34q2-22 18-16" fill="none" stroke="#6d4630" stroke-width="8" stroke-linecap="round"/><path d="M168 103q-6-52 34-54q38 2 34 54z" fill="#8a5b3e"/><path d="M204 103q-2-26 16-26t18 26z" fill="#6d4630"/><path d="M222 66q20 6 34-10" fill="none" stroke="#8a5b3e" stroke-width="11" stroke-linecap="round"/><circle cx="184" cy="30" r="8" fill="#6d4630"/><circle cx="228" cy="30" r="8" fill="#6d4630"/><circle cx="206" cy="33" r="23" fill="#8a5b3e"/><path d="M190 34q0-13 16-9q16-4 16 9q0 18-16 18t-16-18z" fill="#e9b796"/><circle cx="200" cy="32" r="2.8" fill="#1c1210"/><circle cx="213" cy="32" r="2.8" fill="#1c1210"/><path d="M200 43q7 5 13 0" fill="none" stroke="#1c1210" stroke-width="2.4" stroke-linecap="round"/><g fill="var(--lens)" stroke="var(--spec)" stroke-width="4"><circle cx="268" cy="48" r="12"/><circle cx="298" cy="42" r="12"/><path d="M280 46l6-2M309 38l12-8" fill="none"/></g></g>
+</svg>
