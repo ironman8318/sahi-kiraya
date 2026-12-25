@@ -1,7 +1,11 @@
 <section class="band"><div class="in">
 <h2>[[अपना शहर चुनें||Choose your city]]</h2>
-<a class="city" href="vrindavan/"><span class="n">[[वृंदावन||Vrindavan]]</span><span>[[ई-रिक्शा ₹10 या ₹20, मथुरा जंक्शन से ऑटो, पार्किंग, दर्शन का समय||E-rickshaw ₹10 or ₹20, autos from Mathura Junction, parking, temple timings]]</span></a>
-<p class="note">[[बाकी शहर एक-एक करके जोड़े जाएँगे।||More cities will be added one at a time.]]</p>
+<label class="find"><span>[[शहर, देश या जगह का नाम लिखें||Type a city, country or place]]</span><input id="find" type="search" autocomplete="off" placeholder="[[जैसे: वाघा, गोवा, Thailand||For example: Wagah, Goa, Thailand]]"></label>
+<p id="none" class="note" role="status" hidden>[[यह शहर अभी नहीं है। नीचे की पाँच बातें हर शहर में काम आती हैं।||We don’t have that city yet. The five habits below work in any city.]]</p>
+<div class="grp"><h3>[[भारत||India]]</h3><ul class="tiles">
+{{INDIA}}</ul></div>
+<div class="grp"><h3>[[विदेश||Abroad]]</h3><ul class="tiles">
+{{WORLD}}</ul></div>
 </div></section>
 <section class="band deep"><div class="in">
 <h2>[[हर शहर में काम आने वाली बातें||Five habits that work in any city]]</h2>
@@ -19,7 +23,13 @@
 <section class="band help"><div class="in">
 <h2>[[परेशानी हो तो फ़ोन करें||Who to call]]</h2>
 <div class="big">
-<div><div class="n" style="color:#fff">112</div><p>[[पुलिस और इमरजेंसी||Police and emergencies]]</p></div>
-<div><div class="n" style="color:#fff">1363</div><p>[[पर्यटक हेल्पलाइन, 24 घंटे||Tourist helpline, 24 hours]]</p></div>
-<div><div class="n" style="color:#fff">1930</div><p>[[ऑनलाइन या UPI ठगी, तुरंत||Online or UPI fraud, call at once]]</p></div>
+<div><div class="n">112</div><p>[[पुलिस और इमरजेंसी||Police and emergencies]]</p></div>
+<div><div class="n">1363</div><p>[[पर्यटक हेल्पलाइन, 24 घंटे||Tourist helpline, 24 hours]]</p></div>
+<div><div class="n">1930</div><p>[[ऑनलाइन या UPI ठगी, तुरंत||Online or UPI fraud, call at once]]</p></div>
 </div></div></section>
+<script>
+{const box=document.getElementById('find'),none=document.getElementById('none'),groups=[...document.querySelectorAll('.grp')];
+const run=()=>{const q=box.value.trim().toLowerCase();let hits=0;
+for(const g of groups){let n=0;for(const li of g.querySelectorAll('li')){const ok=li.dataset.find.includes(q);li.hidden=!ok;n+=ok}g.hidden=!n;hits+=n}
+none.hidden=hits>0};box.addEventListener('input',run);run()}
+</script>
